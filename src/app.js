@@ -9,7 +9,10 @@ require("./utils/cron-job")
 const initializeSocket = require("./utils/socket");
 
 const app = express();
+console.log(process.env.TOKEN_KEY)
 
+console.log(process.env);
+console.log(process.env.TOKEN_KEY);
 const corsOptions = {
   origin:[
     "http://localhost:5173",
